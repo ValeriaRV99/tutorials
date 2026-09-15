@@ -10,7 +10,7 @@ optimization through to time-dependent response.
 |---|---|
 | [`density_optimization.ipynb`](density_optimization.ipynb) | Basic density optimization in a periodic cubic cell with a single atom. Sets up the grid, initial density and the kinetic, Hartree and XC contributions to the total energy. Start here. |
 | [`structure_optimization_md.ipynb`](structure_optimization_md.ipynb) | Geometry optimization of a cluster, using DFTpy as the electronic-structure engine behind an ASE `Atoms` object via `DFTpyCalculator`. |
-| [`Linerar_response.ipynb`](Linerar_response.ipynb) | Ground-state calculation followed by real-time propagation, to obtain the linear response of the system. |
+| [`Linear_response.ipynb`](Linear_response.ipynb) | Ground-state calculation followed by real-time propagation, to obtain the linear response of the system. |
 | [`NLCC_AE.ipynb`](NLCC_AE.ipynb) | Building a nonlinear core correction from all-electron data produced with PStudio, including analysis in reciprocal space. |
 
 ## Requirements
